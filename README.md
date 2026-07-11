@@ -9,7 +9,7 @@ It is **single player only**, so you're up against a computer, a very non-intell
 To test things out and actually play the game, simply clone the repository:
 
 ```
-git clone https://github.com/nohouse-felix/pytactoe.git
+git clone https://github.com/felixfeichtinger/pytactoe.git
 ```
 
 Run `main.py` with your local Python interpreter:
